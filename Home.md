@@ -24,11 +24,11 @@ Pierwszy z komponentów będzie obsługiwał komunikację z grą Breaklock https
 Drugi z komponentów będzie obsługiwał komunikację z grą Coil
 https://github.com/leereilly/Coil, gdzie użytkownik będzie starał się zamknąć wszystkie niebieskie kule zanim wybuchnął a zarazem unikał zamknięcia czerwonych kul.
 
-Maksymalną liczbę punktów do zdobycia będzie 50 (w czasie rozgrywki pojawi się 50 niebieskich kul w różnych odstępach czasu).
+Maksymalną liczbę punktów do zdobycia będzie 80 (w czasie rozgrywki pojawi się 50 niebieskich kul w różnych odstępach czasu).
 Po 1 punkcie dostaje się za zamknięcie jednej niebieskiej kuli.
 Za zamknięcie czerwonej kuli dostaje się -3 punkty.
 
-Wynik = <liczba punktów> / 50
+Wynik = <liczba punktów> / 80
 
 Zmiany w scenariuszu:
 - zamknięcie niebieskiej kuli daje 1 punkt
