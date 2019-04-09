@@ -39,7 +39,7 @@ Zmiany w scenariuszu:
 
 Zmiany w grafice:
 - tło białe
-- wyświetlanie wyniku odpowiadające podanej punktacji
+- wyświetlanie wyniku odpowiadającej podanej punktacji
 
 
 
