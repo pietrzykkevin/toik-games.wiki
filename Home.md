@@ -35,6 +35,7 @@ Zmiany w scenariuszu:
 - zamknięcie czerwonej kuli daje -3 punkty
 - brak bonusów za zamknięcie większej ilości niebieskich kul naraz
 - brak bonusów za zamknięcie paru kul niebieskich pod rząd
+- brak bonusów za zamknięci kuli w stanie 'tykającej bomby'
 
 Zmiany w grafice:
 - tło białe
