@@ -6,18 +6,25 @@
 * Kevin Pietrzyk
 
 ## Gry:
-* Breaklock
+* Hexahedral 
 * Coil
 
 ## Wizja
 Głównym celem naszego projektu jest stworzenie gier w formie działających komponentów z wcześniej zaimplementowanym serwerem w oparciu o wspólnie ustalony interfejs komunikacji. Komunikacja między wcześniej wspomnianymi częściami całego systemu odbywać się będzie przy pomocy strony webowej, będącej frontendem dla wcześniej wspomnianego serwera, na którym znajdować się będą docelowo zaimplementowane gry.
 
-### Breaklock
+### Hexahedral 
 
-Pierwszy z komponentów będzie obsługiwał komunikację z grą Breaklock https://github.com/maxwellito/breaklock . Breaklock jest połączeniem gry Mastermind i Androidowej blokady ekranu opartej na wzorcu. Gra będzie zwracać output czy udało się przejść dany poziom, w odpowiednim czasie, a wynik zostanie przesłany do serwera. Poziomy trudności będą modyfikować ilość punktów we wzorcu:
- * Easy - 4 punkty
- * Medium - 5 punktów
- * Hard - 6 punktów
+Pierwszy z komponentów będzie obsługiwał komunikację z grą hexahedral https://github.com/mminer/hexahedral . Hexahedral jest grą logiczną, która polega na schowaniu określonych klocków przy użyciu ograniczonych kroków. Gra będzie zwracać output czy udało się przejść dany poziom, w odpowiednim czasie, a wynik zostanie przesłany do serwera. Poziomy trudności będą zależne od wieku gracza i będą modyfikować wielkość planszy:
+ * Easy - 2x2 3x3
+ * Medium - 4x4
+ * Hard - 5x5
+
+Zmiany w scenariuszu:
+-na zagadkę przeznaczona będzie określona ilość czasu
+-ilość prób rozwiązania zagadki obniży liczbę punktów
+
+Zmiany w grafice:
+- tło białe
 
 ### Coil
 
