@@ -7,7 +7,7 @@
 
 ## Gry:
 * Breaklock
-* React simon-says
+* Coil
 
 ## Wizja
 Głównym celem naszego projektu jest stworzenie gier w formie działających komponentów z wcześniej zaimplementowanym serwerem w oparciu o wspólnie ustalony interfejs komunikacji. Komunikacja między wcześniej wspomnianymi częściami całego systemu odbywać się będzie przy pomocy strony webowej, będącej frontendem dla wcześniej wspomnianego serwera, na którym znajdować się będą docelowo zaimplementowane gry.
@@ -19,11 +19,27 @@ Pierwszy z komponentów będzie obsługiwał komunikację z grą Breaklock https
  * Medium - 5 punktów
  * Hard - 6 punktów
 
-### React simon-says
+### Coil
 
-Drugi z komponentów będzie obsługiwał komunikację z grą React simon-says
-https://github.com/weslleyaraujo/react-simon-says, gdzie użytkownik będzie naśladował wybierany w poprawnej kolejności ciąg przycisków. Ciąg przycisków jest w każdej rundzie taki sam powiększony się o 1 na końcu.  W zależności od wieku, będzie większa ilość kolejnych rund, które trzeba pokonać by wygrać grę.
+Drugi z komponentów będzie obsługiwał komunikację z grą Coil
+https://github.com/leereilly/Coil, gdzie użytkownik będzie starał się zamknąć wszystkie niebieskie kule zanim wybuchnął a zarazem unikał zamknięcia czerwonych kul.
 
- * [0-10] - 13 rund
- * [11-16] - 18 rund
- * [16+] - 25 rund
+Maksymalną liczbę punktów do zdobycia będzie 50 (w czasie rozgrywki pojawi się 50 niebieskich kul w różnych odstępach czasu).
+Po 1 punkcie dostaje się za zamknięcie jednej niebieskiej kuli.
+Za zamknięcie czerwonej kuli dostaje się -3 punkty.
+
+Wynik = <liczba punktów> / 50
+
+Zmiany w scenariuszu:
+- zamknięcie niebieskiej kuli daje 1 punkt
+- zamknięcie czerwonej kuli daje -3 punkty
+- brak bonusów za zamknięcie większej ilości niebieskich kul naraz
+- brak bonusów za zamknięcie paru kul niebieskich pod rząd
+
+Zmiany w grafice:
+- tło białe
+- wyświetlanie wyniku odpowiadające podanej punktacji
+
+
+
+
