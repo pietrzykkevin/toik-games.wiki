@@ -20,8 +20,8 @@ Pierwszy z komponentów będzie obsługiwał komunikację z grą hexahedral http
  * Hard - 5x5
 
 Zmiany w scenariuszu:
--na zagadkę przeznaczona będzie określona ilość czasu
--ilość prób rozwiązania zagadki obniży liczbę punktów
+- na zagadkę przeznaczona będzie określona ilość czasu
+- ilość prób rozwiązania zagadki obniży liczbę punktów
 
 Zmiany w grafice:
 - tło białe
