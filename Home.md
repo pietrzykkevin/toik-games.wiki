@@ -20,6 +20,8 @@ Pierwszy z komponentów będzie obsługiwał komunikację z grą hexahedral http
  * Medium - 4x4
  * Hard - 5x5
 
+Wynik = <liczba punktów> - <ilość prób> * 10 + <pozostały czas>%
+
 Zmiany w scenariuszu:
 - na zagadkę przeznaczona będzie określona ilość czasu
 - ilość prób rozwiązania zagadki obniży liczbę punktów
