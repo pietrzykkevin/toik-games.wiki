@@ -8,6 +8,7 @@
 ## Gry:
 * Hexahedral 
 * Coil
+* Tower Building
 
 ## Wizja
 Głównym celem naszego projektu jest stworzenie gier w formie działających komponentów z wcześniej zaimplementowanym serwerem w oparciu o wspólnie ustalony interfejs komunikacji. Komunikacja między wcześniej wspomnianymi częściami całego systemu odbywać się będzie przy pomocy strony webowej, będącej frontendem dla wcześniej wspomnianego serwera, na którym znajdować się będą docelowo zaimplementowane gry.
@@ -48,6 +49,22 @@ Zmiany w grafice:
 - tło białe
 - wyświetlanie wyniku odpowiadającej podanej punktacji
 
+### Tower Building
 
+Trzeci z komponentów będzie obsługiwał komunikację z grą Tower Building
+https://github.com/iamkun/tower_game, która jest grą typu zręcznościowego, gdzie użytkownik stara się upuścić kolejne elementy wieży w odpowiednim czasie, tak aby każdy kolejno upuszczany spadł prawidłowo na poprzednio upuszczony, budując w ten sposób jak najwyższą wieże.
+
+Maksymalną liczbę punktów do zdobycia będzie 1000 (co odpowiada wysokości wieży na około 40 pięter).
+25 punktów za prawidłowo upuszczony element wieży.
+50 punktów za perfekcyjnie upuszczony element wieży.
+
+Wynik = <liczba punktów> / 1000
+
+Zmiany w scenariuszu:
+- zmiana ilości dostępnych pomyłek (tak zwanych żyć)
+
+Zmiany w grafice:
+- ewentualne białe tło
+- przetłumaczenie i przerobienie komponentów gry z chińskiego na angielski
 
 
